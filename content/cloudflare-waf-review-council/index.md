@@ -1,7 +1,7 @@
 +++
 title = 'Using a 3-Agent Review Council to Safely Deploy Cloudflare WAF Rules Against Residential Botnets'
 date = 2026-12-11T12:49:45-05:00
-url = '/cloudflare-waf-review-council/'
+layout = 'case-study'
 draft = false
 +++
 
@@ -10,6 +10,8 @@ Naive IP and ASN blocklists break down as soon as hostile traffic rotates throug
 I operate a client's production web platform solo across two Linux servers behind Cloudflare. Over a recent 30-day window, the platform handled 85.8 million HTTP requests and 11 TB of data transfer, with 59.6% (6 TB) served from cache. A large share of that traffic comes from waves of residential proxy bots, and a sloppy WAF rule can easily 403 legitimate office workers or mobile guests.
 
 To keep ongoing rule changes safe, I built a 3-agent AI review council that audits proposed Cloudflare WAF rules before I approve an atomic deployment.
+
+{{< flow title="Review and deploy loop" items="traffic anomaly|3-agent council audit|human approval|Python JSON build|atomic Cloudflare deploy|Request Tracer & live telemetry" >}}
 
 ## Why a Single Agent Wasn't Enough
 
