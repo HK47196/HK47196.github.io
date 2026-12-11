@@ -53,3 +53,11 @@ The refreshed hosted client served the fixed build within about 20 minutes of ac
 ### Skills demonstrated
 
 Production support, incident triage, log review, server/client isolation, comparative testing across clients, root-cause narrowing, code changes in a maintained fork, build and redeploy workflow, user-facing validation, and clear communication.
+
+## Mitigating Residential Proxy Botnets with a 3-Agent WAF Review Council
+
+{{< flow title="Review and deploy loop" items="traffic anomaly|3-agent council audit|human approval|Python JSON build|atomic Cloudflare deploy|Request Tracer & live telemetry" >}}
+
+To defend a two-server Linux production platform handling 85.8M HTTP requests and 11 TB in 30 days (59.6% cached) against residential proxy botnets without blocking legitimate users, I built a 3-agent review council (false-positive safety, BGP/RIR/RPKI attribution, and WAF architecture/game-theory) that audits custom Cloudflare WAF rules before atomic deployment.
+
+Read the full writeup: [Using a 3-Agent Review Council to Safely Deploy Cloudflare WAF Rules Against Residential Botnets](/cloudflare-waf-review-council/).
