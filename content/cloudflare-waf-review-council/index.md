@@ -3,6 +3,22 @@ title = 'Using a 3-Agent Review Council to Safely Deploy Cloudflare WAF Rules Ag
 date = 2026-12-11T12:49:45-05:00
 layout = 'case-study'
 draft = false
+
+[[glance]]
+label = "Scale"
+text = "85.8M HTTP requests and 11 TB served in 30 days (59.6% cached)"
+
+[[glance]]
+label = "Problem"
+text = "residential proxy botnets rotating across ISP and broker-leased ranges"
+
+[[glance]]
+label = "Process"
+text = "3-agent review council (safety, BGP/RIR/RPKI, WAF architecture) before human approval"
+
+[[glance]]
+label = "Verification"
+text = "atomic JSON deploy, Request Tracer checks, and live firewall-event telemetry"
 +++
 
 Naive IP and ASN blocklists break down as soon as hostile traffic rotates through residential ISP space or broker-leased IPv4 ranges.

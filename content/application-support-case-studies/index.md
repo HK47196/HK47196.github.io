@@ -1,6 +1,22 @@
 +++
 title = "Application Support Case Studies"
 layout = "case-study"
+
+[[glance]]
+label = "Report"
+text = "production Matrix web client rendering problem"
+
+[[glance]]
+label = "Scope"
+text = "hosted client fork, not Synapse or Matrix generally"
+
+[[glance]]
+label = "Signal"
+text = "logs plus comparative client testing"
+
+[[glance]]
+label = "Outcome"
+text = "rebuilt and redeployed in roughly 20 minutes"
 +++
 
 These case studies show application-support work at incident scale. The point is to show what I checked and how I knew the fix landed.

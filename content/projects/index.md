@@ -1,4 +1,6 @@
-# Projects
++++
+title = "Projects"
++++
 
 Selected projects showing troubleshooting, QA, systems, application support, parsing, and full-stack development skills.
 
